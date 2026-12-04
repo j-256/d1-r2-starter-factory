@@ -23,7 +23,7 @@
     "@types/node": "22.20.7",
     "drizzle-kit": "0.31.11",
     "typescript": "5.9.3",
-    "wrangler": "4.169.0"
+    "wrangler": "4.170.0"
   },
   "overrides": {
     "esbuild": "0.28.2",
