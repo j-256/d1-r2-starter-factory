@@ -35,6 +35,7 @@ export const OPENAI_DROP = [
     "tools",
     ".vinext",
     ".wrangler",
+    ".cloudflare",
     ".sites-runtime",
     "outputs",
     "work",
