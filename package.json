@@ -51,7 +51,7 @@
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
     "vinext": "1.4.9",
-    "vite": "8.4.5",
+    "vite": "8.4.6",
     "wrangler": "4.177.0"
   },
   "overrides": {
