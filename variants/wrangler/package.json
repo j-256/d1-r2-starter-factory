@@ -16,10 +16,10 @@
   },
   "dependencies": {
     "drizzle-orm": "0.45.4",
-    "hono": "5.0.5"
+    "hono": "5.0.6"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261217.1",
+    "@cloudflare/workers-types": "5.20261225.1",
     "@types/node": "22.20.8",
     "drizzle-kit": "0.31.11",
     "typescript": "5.9.3",
